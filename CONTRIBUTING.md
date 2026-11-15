@@ -10,6 +10,6 @@ python -m hotwire.verify  # before any PR that touches the patch: steering chang
 
 - Say which vLLM version you ran. Half of this plugin's life is vLLM changing underneath it.
 - "It does nothing and says nothing" is the worst kind of bug here. If you find one, you get the changelog line.
-- Want something to do? [the open questions](https://github.com/moudrkat/moudrkat/blob/main/OPEN-QUESTIONS.md): relative strength and a read operation are both waiting.
+- Want something to do? [the open questions](https://github.com/moudrkat/tell-me): relative strength and a read operation are both waiting.
 
 I answer within a day.
