@@ -364,6 +364,8 @@ not graph physics.
 - Norm-matched and position-targeted steering modes.
 - Tracking the RFC vllm-project/vllm#36998 Phase 2 interface as it lands.
 
+**Running vLLM in production, or stopped by something on the way there?** [Tell me](https://github.com/moudrkat/tell-me): that is the issue I want most.
+
 ## Where this sits in the lab
 
 ```mermaid
